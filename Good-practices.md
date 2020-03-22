@@ -1,7 +1,7 @@
 ## Table of contents
-* [Python Zen](###python%20zen)
-* [Decalogue](###decalogue)
-* [Inspirations](###inspirations)
+* [Python Zen](#python%20zen)
+* [Decalogue](#decalogue)
+* [Inspirations](#inspirations)
 
 ### Python Zen
 
@@ -78,7 +78,7 @@ _Namespaces are one honking great idea -- let's do more of those!_<br>
     for e in elements:
         print(e)
     ```
-    ![One letter variables - risky](https://github.ibm.com/natalia-lis/ibm_wroc.py/blob/master/pictures/naming_err.png)
+    ![One letter variables - risky](https://github.com/NataliaLis/extras/blob/master/pictures/naming_err.png)
 
 4. Import modules
 
