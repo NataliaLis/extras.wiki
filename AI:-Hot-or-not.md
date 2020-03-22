@@ -1,10 +1,19 @@
+## Table of contents
+* [Is AI dangerous?](#ai_danger)
+* [What is AI?](#ai_what)
+* [Tests](#tests)
+* [Bias](#bias)
+* [Fun](#fun)
+
+<a name="ai_danger"></a>
 ### Is AI dangerous?
 
 Will AI rule the world? Will robots kill us?<br>
 On the one hand we remember sweet (at that time) Haley Joel Osment as David in _Artificial Inteligence: AI_ movie, but on the other hand, we watch Elon Musk warning us against power of AI.<br>
 Let's delve into this topic and find out what we should be aware of, scare of, hope of.
 
-### What is AI?
+<a name="ai_what"></a>
+### What is AI
 
 In a nutshell, it's David.<br>
 It is able to reason, discover meaning, generalize, learn from past experience, use language, recall from memory.<br>
@@ -83,3 +92,10 @@ Remember Tay from Microsoft? Internet is full of trolls...<br>
 *Google Deep Mind (that one that creates AlphaGo that beat Lee Se-dol in Go) is mentioned as an example of AGI.
 
 [Presentation](https://slides.com/lisieslajdy/ai_limitations)
+
+---
+
+#### Fun
+
+Match AI system with corresponding bias:<br>
+![Bias match game](https://github.com/NataliaLis/extras/blob/master/pictures/Bias_game.png)
