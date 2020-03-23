@@ -151,5 +151,6 @@ _To be continued_
 
 ___
 ### Inspirations
-Based on [https://gist.github.com/sloria/7001839](https://gist.github.com/sloria/7001839)
+Based on:<br>
+[https://gist.github.com/sloria/7001839](https://gist.github.com/sloria/7001839)<br>
 [Good Habits for Great Coding: Improving Programming Skills with Examples in Python](https://ibmb24.skillport.com/skillportfe/main.action?path=summary/BOOKS/141387)
